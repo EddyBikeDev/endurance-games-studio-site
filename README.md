@@ -19,7 +19,8 @@ Plain HTML/CSS: no build step, no framework, no cookies, no external fonts or tr
 
 ## Edit & publish
 1. Edit the HTML/CSS (header and footer are repeated in each page).
-2. Preview locally: `python -m http.server 8000` then open http://localhost:8000
+2. Preview locally: double-click `preview.bat` (needs Python) — opens http://localhost:8000 with working links.
+   Opening `index.html` directly also renders correctly (asset paths are relative), but folder links won't open index pages.
 3. Commit and push to `main`: GitHub Pages redeploys in about a minute.
 
 ## Hosting
