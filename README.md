@@ -7,13 +7,14 @@ Plain HTML/CSS: no build step, no framework, no cookies, no external fonts or tr
 | Path | Page |
 |---|---|
 | `index.html` | Studio home (EN) |
-| `cycling-master/` | Cycling Master game page |
+| `cycling-master/`, `cycling-master/fr/` | Cycling Master game page EN / FR |
 | `cycling-master/privacy/` | Privacy policy, EN (URL used in Play Console) |
 | `cycling-master/privacy/fr/` | Privacy policy, FR |
 | `privacy/` | Short redirect to the Cycling Master privacy policy |
 | `legal/`, `legal/fr/` | Legal notice EN / FR (mentions légales) |
 | `404.html` | Not-found page |
-| `assets/css/style.css` | All styles (palette from the studio logo) |
+| `assets/css/style.css` | Site-wide styles (palette from the studio logo) |
+| `assets/css/cycling-master.css`, `assets/js/cycling-master.js` | Game page only: hero, feature icons, screenshot carousel |
 | `assets/img/` | Logo, icon, OG image, game screenshots (WebP) |
 | `CNAME` | Custom domain for GitHub Pages |
 
