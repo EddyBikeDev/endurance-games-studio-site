@@ -13,9 +13,10 @@ Plain HTML/CSS: no build step, no framework, no cookies, no external fonts or tr
 | `privacy/` | Short redirect to the Cycling Master privacy policy |
 | `legal/`, `legal/fr/` | Legal notice EN / FR (mentions légales) |
 | `404.html` | Not-found page |
-| `assets/css/style.css` | Site-wide styles (palette from the studio logo) |
+| `assets/css/style.css` | Site-wide styles: navy / cyan / yellow palette and checkered motif from the studio logo (Dec 2026 refresh) |
+| `assets/fonts/` | Barlow (Black Italic, Bold, SemiBold) self-hosted as WOFF2, SIL OFL licence in `OFL.txt` |
 | `assets/css/cycling-master.css`, `assets/js/cycling-master.js` | Game page only: hero, feature icons, screenshot carousel |
-| `assets/img/` | Logo, icon, OG image, game screenshots (WebP) |
+| `assets/img/` | Studio logo (`logo-studio.svg`, `egs-symbol.svg`), icon, OG image, Cycling Master logo, game screenshots (WebP) |
 | `CNAME` | Custom domain for GitHub Pages |
 
 ## Edit & publish
