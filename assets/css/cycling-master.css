@@ -88,3 +88,5 @@
   .shots{scroll-behavior:auto}
 }
 #screens{background:var(--navy-deep)}
+
+@media (max-width:820px){.hero-game .app-id{justify-content:center}}
