@@ -91,20 +91,17 @@
 
 @media (max-width:820px){.hero-game .app-id{justify-content:center}}
 
-/* ---------- Videos (YouTube, click to load) ---------- */
-.videos{display:grid;grid-auto-flow:column;grid-auto-columns:max-content;align-items:start;gap:20px;overflow-x:auto;padding:8px 2px 18px;scroll-snap-type:x mandatory;scrollbar-width:thin}
-.videos .v{margin:0;scroll-snap-align:start}
-.videos .v{width:min(560px,82vw)}
-.videos .v.short{width:min(200px,46vw)}
-.yt,.videos iframe{position:relative;display:block;width:100%;aspect-ratio:16/9;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--navy-2);padding:0;cursor:pointer}
-.videos .short .yt,.videos .short iframe{aspect-ratio:9/16}
-.yt img{width:100%;height:100%;object-fit:cover;transition:transform .35s ease}
-.yt:hover img{transform:scale(1.03)}
-.yt .play{position:absolute;left:50%;top:50%;width:68px;height:48px;transform:translate(-50%,-50%);background:var(--yellow);
-  clip-path:polygon(8px 0,100% 0,calc(100% - 8px) 100%,0 100%)}
-.yt .play::after{content:"";position:absolute;left:28px;top:14px;border:10px solid transparent;border-left:16px solid var(--navy);border-right:0}
-.videos figcaption{margin-top:10px;font:italic 900 16px/1.2 var(--display);text-transform:uppercase;color:var(--text)}
-.videos .note{display:block;margin-top:2px;font:13px/1.4 var(--font);color:var(--muted);text-transform:none}
+/* ---------- Trailer (YouTube, click to load) ---------- */
+.trailer{margin-top:6px}
+.trailer .yt,.trailer iframe{position:relative;display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:22px;overflow:hidden;background:var(--navy-2);padding:0;cursor:pointer;
+  box-shadow:0 0 0 1px var(--line),0 28px 70px rgba(0,0,0,.5)}
+.yt img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .4s ease,filter .4s ease}
+.yt:hover img,.yt:focus-visible img{transform:scale(1.025);filter:brightness(1.06)}
+.yt .play{position:absolute;left:50%;top:50%;width:112px;height:76px;transform:translate(-50%,-50%);background:var(--yellow);
+  clip-path:polygon(14px 0,100% 0,calc(100% - 14px) 100%,0 100%);transition:transform .2s ease,background .2s ease}
+.yt .play::after{content:"";position:absolute;left:44px;top:21px;border:17px solid transparent;border-left:28px solid var(--navy);border-right:0}
+.yt:hover .play,.yt:focus-visible .play{background:var(--yellow-hi);transform:translate(-50%,-50%) scale(1.08)}
+@media (max-width:600px){.trailer .yt,.trailer iframe{border-radius:14px}.yt .play{width:84px;height:58px}.yt .play::after{left:33px;top:16px;border-width:13px;border-left-width:21px}}
 .phone video{display:block;width:100%;border-radius:28px}
 @media (max-width:820px){.phone video{border-radius:23px}}
-@media (prefers-reduced-motion:reduce){.yt img{transition:none}}
+@media (prefers-reduced-motion:reduce){.yt img,.yt .play{transition:none}}
