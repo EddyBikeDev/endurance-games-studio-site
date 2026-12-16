@@ -1,12 +1,44 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://endurancegamesstudio.com/</loc></url>
-  <url><loc>https://endurancegamesstudio.com/cycling-master/</loc></url>
-  <url><loc>https://endurancegamesstudio.com/cycling-master/fr/</loc></url>
-  <url><loc>https://endurancegamesstudio.com/cycling-master/privacy/</loc></url>
-  <url><loc>https://endurancegamesstudio.com/cycling-master/privacy/fr/</loc></url>
-  <url><loc>https://endurancegamesstudio.com/cycling-master/delete-account/</loc></url>
-  <url><loc>https://endurancegamesstudio.com/cycling-master/delete-account/fr/</loc></url>
-  <url><loc>https://endurancegamesstudio.com/legal/</loc></url>
-  <url><loc>https://endurancegamesstudio.com/legal/fr/</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://endurancegamesstudio.com/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://endurancegamesstudio.com/cycling-master/</loc><lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://endurancegamesstudio.com/cycling-master/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://endurancegamesstudio.com/cycling-master/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://endurancegamesstudio.com/cycling-master/"/>
+  </url>
+  <url><loc>https://endurancegamesstudio.com/cycling-master/fr/</loc><lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://endurancegamesstudio.com/cycling-master/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://endurancegamesstudio.com/cycling-master/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://endurancegamesstudio.com/cycling-master/"/>
+  </url>
+  <url><loc>https://endurancegamesstudio.com/cycling-master/privacy/</loc><lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://endurancegamesstudio.com/cycling-master/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://endurancegamesstudio.com/cycling-master/privacy/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://endurancegamesstudio.com/cycling-master/privacy/"/>
+  </url>
+  <url><loc>https://endurancegamesstudio.com/cycling-master/privacy/fr/</loc><lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://endurancegamesstudio.com/cycling-master/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://endurancegamesstudio.com/cycling-master/privacy/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://endurancegamesstudio.com/cycling-master/privacy/"/>
+  </url>
+  <url><loc>https://endurancegamesstudio.com/cycling-master/delete-account/</loc><lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://endurancegamesstudio.com/cycling-master/delete-account/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://endurancegamesstudio.com/cycling-master/delete-account/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://endurancegamesstudio.com/cycling-master/delete-account/"/>
+  </url>
+  <url><loc>https://endurancegamesstudio.com/cycling-master/delete-account/fr/</loc><lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://endurancegamesstudio.com/cycling-master/delete-account/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://endurancegamesstudio.com/cycling-master/delete-account/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://endurancegamesstudio.com/cycling-master/delete-account/"/>
+  </url>
+  <url><loc>https://endurancegamesstudio.com/legal/</loc><lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://endurancegamesstudio.com/legal/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://endurancegamesstudio.com/legal/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://endurancegamesstudio.com/legal/"/>
+  </url>
+  <url><loc>https://endurancegamesstudio.com/legal/fr/</loc><lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://endurancegamesstudio.com/legal/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://endurancegamesstudio.com/legal/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://endurancegamesstudio.com/legal/"/>
+  </url>
 </urlset>
