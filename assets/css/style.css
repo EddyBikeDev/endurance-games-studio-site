@@ -181,7 +181,7 @@ section.band{background:var(--navy-deep)}
 .store-badge:hover{color:#fff;transform:translateY(-2px)}
 .store-badge svg{width:24px;height:30px;fill:none;stroke:#fff;stroke-width:1.7;stroke-linecap:round}
 .store-badge span{display:flex;flex-direction:column;gap:3px}
-.store-badge small{font:600 11px/1 var(--font);letter-spacing:.02em}
+.store-badge small{font:600 11px/1 var(--font);letter-spacing:.04em;text-transform:uppercase}
 .store-badge b{font:600 22px/1 var(--font);letter-spacing:-.01em}
 .store-note{margin:12px 0 0;font-size:14px;color:var(--muted)}
 .hero-note small{display:block;margin:4px 0 0 16px;font-size:13px}
