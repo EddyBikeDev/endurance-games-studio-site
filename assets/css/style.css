@@ -231,3 +231,13 @@ section.band{background:var(--navy-deep)}
 @media (max-width:900px){.nav a[href="/#about"]{display:none}.nav{gap:18px}}
 @media (max-width:430px){.nav:has(.lang) a[href="/#community"]{display:none}.nav{gap:11px}}
 @media (max-width:400px){.nav a[href="/#community"]{display:none}}
+
+/* Store buttons: stacked, same width (widest label), icon + centred text */
+.store-btns{display:inline-grid;grid-template-columns:1fr;gap:12px;margin-top:14px}
+.store-btns .btn{justify-content:center;gap:10px}
+.btns + .store-btns{display:grid;width:max-content;max-width:100%}
+.btn .ico-store{flex:none;width:20px;height:20px;fill:currentColor;margin-top:-2px}
+.store-badge svg.apple{fill:#fff;stroke:none;width:26px;height:28px}
+.store-badge{min-width:188px}
+.btn .ico-store.ico-android{width:27px;height:18px;margin-top:-3px}
+.btn .ico-store:not(.ico-android){width:23px;height:23px;margin-top:-4px}

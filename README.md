@@ -43,3 +43,7 @@ Posts are plain HTML pages like the rest of the site. Easiest way, by hand:
 ## Hosting
 - GitHub Pages: Settings → Pages → Deploy from branch `main` / root, custom domain `endurancegamesstudio.com`, Enforce HTTPS.
 - DNS at netcup: apex `A` records to GitHub Pages IPs, `www` CNAME to `eddybikedev.github.io`.
+
+## Credits
+- The Android robot is reproduced or modified from work created and shared by Google and used according to terms described in the Creative Commons 3.0 Attribution License (Android head icon on the Google Play buttons).
+- Google Play and the Google Play logo are trademarks of Google LLC. Apple, the Apple logo and App Store are trademarks of Apple Inc.
