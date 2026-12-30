@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-  <url><loc>https://endurancegamesstudio.com/</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://endurancegamesstudio.com/cycling-master/</loc><lastmod>2026-12-16</lastmod>
+  <url><loc>https://endurancegamesstudio.com/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://endurancegamesstudio.com/cycling-master/</loc><lastmod>2026-12-30</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://endurancegamesstudio.com/cycling-master/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://endurancegamesstudio.com/cycling-master/fr/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://endurancegamesstudio.com/cycling-master/"/>
   </url>
-  <url><loc>https://endurancegamesstudio.com/cycling-master/fr/</loc><lastmod>2026-12-16</lastmod>
+  <url><loc>https://endurancegamesstudio.com/cycling-master/fr/</loc><lastmod>2026-12-30</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://endurancegamesstudio.com/cycling-master/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://endurancegamesstudio.com/cycling-master/fr/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://endurancegamesstudio.com/cycling-master/"/>
@@ -41,4 +41,46 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://endurancegamesstudio.com/legal/fr/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://endurancegamesstudio.com/legal/"/>
   </url>
+  <!-- news:start -->
+  <url><loc>https://endurancegamesstudio.com/news/</loc><lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://endurancegamesstudio.com/news/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://endurancegamesstudio.com/news/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://endurancegamesstudio.com/news/"/>
+  </url>
+  <url><loc>https://endurancegamesstudio.com/news/fr/</loc><lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://endurancegamesstudio.com/news/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://endurancegamesstudio.com/news/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://endurancegamesstudio.com/news/"/>
+  </url>
+  <url><loc>https://endurancegamesstudio.com/news/molten-cobble/</loc><lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://endurancegamesstudio.com/news/molten-cobble/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://endurancegamesstudio.com/news/molten-cobble/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://endurancegamesstudio.com/news/molten-cobble/"/>
+  </url>
+  <url><loc>https://endurancegamesstudio.com/news/molten-cobble/fr/</loc><lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://endurancegamesstudio.com/news/molten-cobble/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://endurancegamesstudio.com/news/molten-cobble/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://endurancegamesstudio.com/news/molten-cobble/"/>
+  </url>
+  <url><loc>https://endurancegamesstudio.com/news/cycling-master-ios/</loc><lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://endurancegamesstudio.com/news/cycling-master-ios/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://endurancegamesstudio.com/news/cycling-master-ios/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://endurancegamesstudio.com/news/cycling-master-ios/"/>
+  </url>
+  <url><loc>https://endurancegamesstudio.com/news/cycling-master-ios/fr/</loc><lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://endurancegamesstudio.com/news/cycling-master-ios/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://endurancegamesstudio.com/news/cycling-master-ios/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://endurancegamesstudio.com/news/cycling-master-ios/"/>
+  </url>
+  <url><loc>https://endurancegamesstudio.com/news/trailer/</loc><lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://endurancegamesstudio.com/news/trailer/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://endurancegamesstudio.com/news/trailer/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://endurancegamesstudio.com/news/trailer/"/>
+  </url>
+  <url><loc>https://endurancegamesstudio.com/news/trailer/fr/</loc><lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://endurancegamesstudio.com/news/trailer/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://endurancegamesstudio.com/news/trailer/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://endurancegamesstudio.com/news/trailer/"/>
+  </url>
+  <!-- news:end -->
 </urlset>
