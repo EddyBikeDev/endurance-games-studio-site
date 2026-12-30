@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+  <title>Endurance Games Studio — News</title>
+  <link>https://endurancegamesstudio.com/news/</link>
+  <description>Announcements, events, new sets and videos from Cycling Master.</description>
+  <language>en</language>
+  <item>
+    <title>New set: Molten Cobble — Hell of the North, January 4–10</title>
+    <link>https://endurancegamesstudio.com/news/molten-cobble/</link>
+    <guid>https://endurancegamesstudio.com/news/molten-cobble/</guid>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0100</pubDate>
+    <description>From January 4 to 10, 2027, the Hell of the North event in Cycling Master brings Molten Cobble, a new five-piece set: helmet, jersey, shoes, frame and wheels.</description>
+  </item>
+  <item>
+    <title>Cycling Master is now on iOS</title>
+    <link>https://endurancegamesstudio.com/news/cycling-master-ios/</link>
+    <guid>https://endurancegamesstudio.com/news/cycling-master-ios/</guid>
+    <pubDate>Tue, 29 Dec 2026 09:00:00 +0100</pubDate>
+    <description>Cycling Master: Team Manager is out on the App Store for iPhone, in 172 countries and regions. Not yet available in the European Union.</description>
+  </item>
+  <item>
+    <title>Watch the Cycling Master trailer</title>
+    <link>https://endurancegamesstudio.com/news/trailer/</link>
+    <guid>https://endurancegamesstudio.com/news/trailer/</guid>
+    <pubDate>Fri, 11 Dec 2026 09:00:00 +0100</pubDate>
+    <description>The official trailer of Cycling Master, the idle cycling manager game: craft your bike, train your rider and race up the leagues.</description>
+  </item>
+</channel>
+</rss>

@@ -105,3 +105,14 @@
 .phone video{display:block;width:100%;border-radius:28px}
 @media (max-width:820px){.phone video{border-radius:23px}}
 @media (prefers-reduced-motion:reduce){.yt img,.yt .play{transition:none}}
+
+/* ---------- Dec 2026 screens (taller phones), links under the store buttons ---------- */
+.hero-visual{height:560px}
+@media (max-width:820px){.hero-visual{height:450px}}
+.hero-more{display:flex;flex-wrap:wrap;gap:6px 22px;margin:16px 0 0;font:600 14px/1.2 var(--display);letter-spacing:.08em;text-transform:uppercase}
+.hero-more a{color:var(--muted);text-decoration:none;border-bottom:1px solid var(--line);padding-bottom:3px}
+.hero-more a::after{content:" \203A";color:var(--yellow)}
+.hero-more a:hover{color:var(--text);border-color:var(--yellow)}
+@media (max-width:820px){.hero-more{justify-content:center}}
+.hero-game .store-btns{margin-top:28px}
+@media (max-width:820px){.hero-game .store-btns{margin-left:auto;margin-right:auto}}
